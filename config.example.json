@@ -1,0 +1,23 @@
+{
+  "topics": [
+    {
+      "name": "TMR磁传感器",
+      "keywords": ["TMR sensor", "tunnel magnetoresistance", "magnetic tunnel junction sensor", "GMR sensor", "magnetic field sensor"],
+      "arxiv_categories": ["cond-mat.mes-hall", "physics.app-ph", "physics.ins-det"]
+    },
+    {
+      "name": "MRAM磁存储器",
+      "keywords": ["MRAM", "STT-MRAM", "SOT-MRAM", "magnetic random access memory", "spin transfer torque", "spin orbit torque"],
+      "arxiv_categories": ["cond-mat.mtrl-sci", "cond-mat.mes-hall", "physics.app-ph"]
+    },
+    {
+      "name": "自旋电子学",
+      "keywords": ["spintronics", "spin Hall effect", "DMI", "skyrmion", "magnetic tunnel junction"],
+      "arxiv_categories": ["cond-mat.mes-hall", "cond-mat.mtrl-sci"]
+    }
+  ],
+
+  "time_range": "last_7_days",
+  "max_papers_per_topic": 15,
+  "output_dir": "papers"
+}
